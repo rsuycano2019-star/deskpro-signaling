@@ -1,0 +1,13 @@
+{
+  "name": "deskpro-signaling",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DeskPro signaling server (single-file build, no dependencies to install)",
+  "main": "signaling.js",
+  "scripts": {
+    "start": "node signaling.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
